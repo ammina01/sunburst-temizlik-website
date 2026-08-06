@@ -12,7 +12,7 @@ const content = {
     servicesCta: "View our services",
     coverage: "Serving all cities & areas across KKTC",
     servicesEyebrow: "What we do",
-    servicesTitle: "Complete property care, one trusted team.",
+    servicesTitle: "Complete property care from one trusted team.",
     servicesIntro: "From everyday freshness to detailed garden work, choose the service your property needs.",
     services: [
       ["House Cleaning", "Thoughtful cleaning for apartments, villas and houses of every size — from 1+1 to 4+1 and beyond.", "home"],
@@ -33,16 +33,16 @@ const content = {
     aboutTitle: "Professional service, grounded in care.",
     aboutText1: "Sunburst Temizlik provides cleaning and garden maintenance services throughout Northern Cyprus. We approach every property with professionalism, reliability and close attention to detail.",
     aboutText2: "Every home and garden is different. That is why we listen first, understand what you need and shape the service around your property.",
-    values: [["Reliable", "Clear communication and a professional approach."], ["Detail-minded", "Careful work shaped around your property."], ["Flexible", "Services for different spaces and requirements."], ["Customer-focused", "Your needs guide the work from the start."]],
+    values: [["Reliable", "Clear communication and a professional approach."], ["Detail-minded", "Careful work tailored to your property."], ["Flexible", "Services for different spaces and requirements."], ["Customer-focused", "Your needs guide the work from the start."]],
     pricingEyebrow: "Personalised pricing",
     pricingTitle: "A quote that fits the work.",
     pricingText: "Pricing depends on the service, property size and condition, garden work required, and your specific needs. For specific pricing, please contact us for a personalised quote.",
     includedTitle: "Included in general cleaning",
     includedBadge: "Included",
-    includedServices: ["Vacuuming all rooms", "Cleaning doors, windowsills, skirting boards and shower channels", "Interior and exterior window cleaning", "Dusting curtains and washing them when requested", "Cleaning under beds and sofas and inside wardrobes", "Dusting all surfaces (tables, desks, coffee tables, TVs and more)", "Cleaning the outside of kitchen cabinets", "Cleaning the outside of the refrigerator", "Cleaning the oven, extractor hood and hob", "Detailed bathroom and WC cleaning, including the shower, sink, toilet and shower enclosure", "Cleaning doors, mirrors, glass and frames", "Balcony cleaning", "Cleaning air conditioners and fans when present", "Removing cobwebs", "Lifting rugs, vacuuming, shaking them out and replacing them"],
+    includedServices: ["Vacuuming and mopping all rooms", "Cleaning doors, windowsills, electrical outlets, skirting boards and wall edges", "Interior and exterior window cleaning", "Dusting curtains and washing and rehanging them when requested", "Cleaning under beds and sofas and between wardrobes", "Dusting all surfaces (shelves, tables, coffee tables, TV units and more)", "Cleaning the outside of kitchen cabinets", "Cleaning the outside of the refrigerator", "Cleaning the oven, extractor hood and hob", "Detailed bathroom and WC cleaning, including wall tiles, the sink, toilet and shower enclosure", "Cleaning doors, mirrors, glass and frames", "Balcony cleaning", "Cleaning air conditioners and chandeliers", "Terrace cleaning, when applicable", "Lifting rugs, vacuuming and shaking them out, then putting them back in place"],
     extrasTitle: "Available for an extra charge",
     extrasBadge: "Priced separately",
-    extraServices: ["Ironing", "On-site sofa and carpet cleaning", "On-site roller blind cleaning", "Wardrobe interior organisation and cleaning", "Shutter cleaning", "Mattress and quilt cleaning"],
+    extraServices: ["Ironing", "On-site sofa and carpet cleaning", "On-site roller blind cleaning", "Wardrobe interior organisation and cleaning", "Shutter cleaning", "Bed and mattress cleaning"],
     extrasNote: "Add-on prices depend on quantity, dimensions and condition. Contact us for an exact quote.",
     contactEyebrow: "Let’s talk",
     contactTitle: "Tell us what your property needs.",
@@ -75,7 +75,8 @@ const content = {
       ["What should I send before booking?", "Your location, preferred service, approximate property size and a few photos or a short video can help us assess the work more accurately."]
     ],
     city: "City / area",
-    date: "Preferred date (optional)"
+    date: "Preferred date (optional)",
+    navAria: "Main navigation", languageAria: "Choose language", menuAria: "Toggle menu", highlightsAria: "Service highlights", imageAlt: "Professional cleaning at a Mediterranean home with a maintained garden"
   },
   tr: {
     nav: ["Ana Sayfa", "Hizmetler", "Hakkımızda", "Neden Biz", "İletişim"],
@@ -86,7 +87,7 @@ const content = {
     servicesCta: "Hizmetlerimizi inceleyin",
     coverage: "KKTC’nin tüm şehir ve bölgelerinde hizmet",
     servicesEyebrow: "Neler yapıyoruz",
-    servicesTitle: "Tüm mülk bakımı için güvendiğiniz tek ekip.",
+    servicesTitle: "Tüm mülk bakım ihtiyaçlarınız için güvenilir tek ekip.",
     servicesIntro: "Günlük temizlikten detaylı bahçe işlerine kadar mülkünüzün ihtiyaç duyduğu hizmeti seçin.",
     services: [
       ["Ev Temizliği", "1+1’den 4+1’e ve daha büyüğüne; her ölçekte daire, villa ve mülk için özenli temizlik.", "home"],
@@ -107,13 +108,13 @@ const content = {
     aboutTitle: "Özenli ve profesyonel hizmet.",
     aboutText1: "Sunburst Temizlik, Kuzey Kıbrıs genelinde temizlik ve bahçe bakım hizmetleri sunar. Her mülke profesyonellik, güvenilirlik ve ayrıntılara gösterdiğimiz özenle yaklaşırız.",
     aboutText2: "Her ev ve bahçe farklıdır. Bu nedenle önce sizi dinler, ihtiyacınızı anlar ve hizmeti mülkünüze göre şekillendiririz.",
-    values: [["Güvenilir", "Açık iletişim ve profesyonel yaklaşım."], ["Özenli", "Mülkünüze göre planlanan dikkatli çalışma."], ["Esnek", "Farklı alan ve ihtiyaçlara uygun hizmetler."], ["Müşteri odaklı", "Çalışmayı en baştan ihtiyaçlarınız yönlendirir."]],
+    values: [["Güvenilir", "Açık iletişim ve profesyonel yaklaşım."], ["Özenli", "Mülkünüze göre planlanan dikkatli çalışma."], ["Esnek", "Farklı alan ve ihtiyaçlara uygun hizmetler."], ["Müşteri odaklı", "İhtiyaçlarınız, çalışmalarımıza en başından yön verir."]],
     pricingEyebrow: "Kişiye özel fiyatlandırma",
     pricingTitle: "İşe uygun, size özel teklif.",
     pricingText: "Fiyatlar; hizmet türüne, mülkün büyüklüğüne ve durumuna, gerekli bahçe işlerine ve özel ihtiyaçlarınıza göre değişir. Net fiyat bilgisi için lütfen bizimle iletişime geçerek size özel teklif alın.",
     includedTitle: "Genel temizliğe dahil hizmetler",
     includedBadge: "Fiyata dahil",
-    includedServices: ["Tüm odaların süpürülmesi", "Kapı, pervaz, priz, süpürgelik ve duş kanallarının silinmesi", "Camların iç ve dış temizliği", "Perdelerin tozunun alınması, talep edilirse yıkanıp asılması", "Yatak ve koltuk altları ile dolap aralarının temizlenmesi", "Tüm yüzeylerin tozunun alınması (raf, masa, sehpa, TV ünitesi vb.)", "Mutfak dolaplarının dış temizliği", "Buzdolabı dış temizliği", "Fırın, aspiratör ve ocak temizliği", "Banyo ve tuvaletin detaylı temizliği (duvar fayansları, lavabo, klozet ve duşakabin dahil)", "Kapıların, aynaların, cam ve çerçevelerin silinmesi", "Balkonların temizliği", "Varsa klima ve avizelerin temizliği", "Örümcek ağlarının alınması", "Halıların kaldırılıp süpürülmesi, silkelenip tekrar yerleştirilmesi"],
+    includedServices: ["Tüm odaların süpürülüp silinmesi", "Kapı, pervaz, priz, süpürgelik ve duvar kenarlarının silinmesi", "Camların iç ve dış temizliği", "Perdelerin tozunun alınması, talep edilirse yıkanıp asılması", "Yatak ve koltuk altları ile dolap aralarının temizlenmesi", "Tüm yüzeylerin tozunun alınması (raf, masa, sehpa, TV ünitesi vb.)", "Mutfak dolaplarının dış temizliği", "Buzdolabı dış temizliği", "Fırın, aspiratör ve ocak temizliği", "Banyo ve tuvaletin detaylı temizliği (duvar fayansları, lavabo, klozet ve duşakabin dahil)", "Kapıların, aynaların, camların ve çerçevelerin silinmesi", "Balkonların temizliği", "Klimaların ve avizelerin temizliği", "Varsa terasların temizliği", "Halıların kaldırılıp süpürülmesi, silkelenip tekrar yerleştirilmesi"],
     extrasTitle: "Ekstra ücrete tabi hizmetler",
     extrasBadge: "Ayrı fiyatlandırılır",
     extraServices: ["Ütü", "Yerinde koltuk ve halı yıkama hizmeti", "Yerinde stor perde yıkama hizmeti", "Dolap içi düzenleme ve temizleme", "Panjur temizliği", "Yatak ve şilte temizliği"],
@@ -130,11 +131,11 @@ const content = {
     sent: "Teşekkürler! Mesajınız WhatsApp üzerinden gönderilmeye hazır.",
     trust: [["Ev ve bahçe", "İçeride ve dışarıda tek ekip"], ["KKTC geneli", "Tüm şehirlerde hizmet"], ["Net teklifler", "Mülkünüze göre fiyat"], ["Doğrudan iletişim", "Telefon veya WhatsApp"]],
     processEyebrow: "Başından itibaren kolay",
-    processTitle: "İlk mesajdan özenle bakılan bir mülke.",
+    processTitle: "İlk mesajdan özenle bakılmış bir mülke.",
     processText: "Karmaşık rezervasyon sistemi yok. İhtiyacınızı anlatın, detayları sizinle doğrudan görüşelim.",
     steps: [["Mülkünüzü anlatın", "Hizmeti seçin; büyüklük, konum ve durum bilgilerini paylaşın."], ["Size özel teklif alın", "İşi netleştirip ihtiyaçlarınıza göre fiyat sunalım."], ["Uygun zamanı seçin", "Anlaştıktan sonra hizmet için uygun bir gün planlayalım."]],
     areasEyebrow: "Kuzey Kıbrıs genelinde",
-    areasTitle: "Mülkünüz nerede olursa olsun yerel özen.",
+    areasTitle: "Mülkünüz nerede olursa olsun, aynı özenli hizmet.",
     areasText: "KKTC genelindeki tüm şehir ve çevre bölgelerden temizlik ve bahçe bakımı taleplerinizi bekliyoruz.",
     areas: ["Lefkoşa", "Girne", "Gazimağusa", "İskele", "Güzelyurt", "Lefke"],
     allAreas: "Tüm şehir, kasaba ve köyler",
@@ -149,7 +150,8 @@ const content = {
       ["Rezervasyondan önce ne göndermeliyim?", "Konum, tercih edilen hizmet, yaklaşık mülk büyüklüğü ve birkaç fotoğraf veya kısa video işi daha doğru değerlendirmemize yardımcı olur."]
     ],
     city: "Şehir / bölge",
-    date: "Tercih edilen tarih (isteğe bağlı)"
+    date: "Tercih edilen tarih (isteğe bağlı)",
+    navAria: "Ana menü", languageAria: "Dil seçin", menuAria: "Menüyü aç veya kapat", highlightsAria: "Hizmet özellikleri", imageAlt: "Bakımlı bahçesi olan bir Akdeniz evinde profesyonel temizlik"
   }
 };
 
@@ -202,17 +204,17 @@ export default function Home() {
         <span className="brand-mark"><HouseLogo /></span>
         <span><b>SUNBURST</b><small>TEMİZLİK</small></span>
       </a>
-      <nav className={menu ? "nav open" : "nav"} aria-label="Main navigation">
+      <nav className={menu ? "nav open" : "nav"} aria-label={t.navAria}>
         {t.nav.map((n, i) => <a key={n} href={`#${navIds[i]}`} onClick={() => setMenu(false)}>{n}</a>)}
         <div className="mobile-social"><a href="https://instagram.com/sunburst.ltd1">Instagram</a><a href="https://facebook.com/search/top?q=Sunburst%20Trading">Facebook</a></div>
       </nav>
       <div className="header-actions">
-        <div className="language" aria-label="Choose language">
+        <div className="language" aria-label={t.languageAria}>
           <button className={lang === "en" ? "active" : ""} onClick={() => setLang("en")}>EN</button><span>/</span>
           <button className={lang === "tr" ? "active" : ""} onClick={() => setLang("tr")}>TR</button>
         </div>
         <a className="btn btn-small" href="#contact">{t.quote}<span>→</span></a>
-        <button className={menu ? "hamburger active" : "hamburger"} onClick={() => setMenu(!menu)} aria-label="Toggle menu"><i></i><i></i><i></i></button>
+        <button className={menu ? "hamburger active" : "hamburger"} onClick={() => setMenu(!menu)} aria-label={t.menuAria}><i></i><i></i><i></i></button>
       </div>
     </header>
 
@@ -232,7 +234,7 @@ export default function Home() {
         <div className="scroll-line"></div>
       </section>
 
-      <section className="trust-strip" aria-label="Service highlights">
+      <section className="trust-strip" aria-label={t.highlightsAria}>
         {t.trust.map(([title, text], i) => <div key={title}><span>0{i + 1}</span><p><b>{title}</b><small>{text}</small></p></div>)}
       </section>
 
@@ -294,7 +296,7 @@ export default function Home() {
       </section>
 
       <section className="section about" id="about">
-        <div className="about-visual reveal"><img src="/images/sunburst-hero.png" alt="Professional cleaning at a Mediterranean home with a maintained garden"/><div className="orange-block"></div></div>
+        <div className="about-visual reveal"><img src="/images/sunburst-hero.png" alt={t.imageAlt}/><div className="orange-block"></div></div>
         <div className="about-copy reveal"><p className="eyebrow">{t.aboutEyebrow}</p><h2>{t.aboutTitle}</h2><p>{t.aboutText1}</p><p>{t.aboutText2}</p>
           <div className="values">{t.values.map(([a,b]) => <div key={a}><span>✓</span><p><b>{a}</b><small>{b}</small></p></div>)}</div>
         </div>

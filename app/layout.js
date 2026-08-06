@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Sunburst Temizlik | Cleaning & Garden Services in Northern Cyprus",
-  description: "Professional indoor cleaning and outdoor garden maintenance services across Northern Cyprus. Contact Sunburst Temizlik for a personalized quote.",
+  description: "Professional indoor cleaning and outdoor garden maintenance services across Northern Cyprus. Contact Sunburst Temizlik for a personalised quote.",
   keywords: ["Northern Cyprus cleaning", "KKTC cleaning services", "house cleaning Cyprus", "garden maintenance KKTC", "Girne cleaning", "Lefkoşa cleaning"],
   icons: { icon: "/favicon.svg" },
   openGraph: {

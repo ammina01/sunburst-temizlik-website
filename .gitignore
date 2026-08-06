@@ -1,5 +1,6 @@
 node_modules/
 .next/
+.next-stale-*/
 .open-next/
 $gitDir/
 temporary-portable-git/
